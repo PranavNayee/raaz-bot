@@ -1,0 +1,3 @@
+[submodule "Sheru-bot"]
+	path = Sheru-bot
+	url = https://github.com/PranavNayee/Sheru-bot.git
